@@ -1,3 +1,7 @@
+<img width="779" height="748" alt="scalar-dashboard" src="https://github.com/user-attachments/assets/4d8cfb47-1d8f-4919-a70b-fe7aecd8a1b4" />
+<img width="779" height="748" alt="main-dashboard" src="https://github.com/user-attachments/assets/b7ad7faa-8653-41f3-ac89-0a7d050d9632" />
+<img width="779" height="748" alt="add-record-lab-Bpng" src="https://github.com/user-attachments/assets/60532f6a-6cfb-461b-9e45-ea0edeb0939b" />
+<img width="779" height="748" alt="add-record-lab-A" src="https://github.com/user-attachments/assets/5c075a0c-683a-4da3-ab8d-fb4eb1a8c37a" />
 # MediMerge
 
 MediMerge is a full-stack .NET and Flutter application built exclusively for the Kamsoft recruitment workshop. It ingests medical lab results in different formats, normalizes them through a pluggable processing pipeline, and presents the outcome in a recruiter-friendly dashboard designed for fast clinical review.
