@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MediMerge.Api/MediMerge.Api.csproj" />
+  <Project Path="MediMerge.Application/MediMerge.Application.csproj" />
+  <Project Path="MediMerge.Domain/MediMerge.Domain.csproj" />
+  <Project Path="MediMerge.Infrastructure/MediMerge.Infrastructure.csproj" />
+</Solution>

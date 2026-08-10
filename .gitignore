@@ -1,0 +1,25 @@
+# .NET
+**/bin/
+**/obj/
+**/TestResults/
+.vs/
+*.user
+*.userosscache
+*.suo
+*.cache
+*.sln.docstates
+
+# Flutter / Dart
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/build/
+**/coverage/
+
+# IDEs and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
