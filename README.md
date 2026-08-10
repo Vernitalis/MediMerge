@@ -5,19 +5,19 @@ MediMerge is a full-stack .NET and Flutter application built exclusively for the
 ## Preview
 ![Main dashboard](https://github.com/user-attachments/assets/b7ad7faa-8653-41f3-ac89-0a7d050d9632)
 
-Main dashboard: the primary recruiter-facing view with severity-aware patient cards.
+Main dashboard: primary view with severity-aware patient cards.
 
 ![Scalar dashboard](https://github.com/user-attachments/assets/4d8cfb47-1d8f-4919-a70b-fe7aecd8a1b4)
 
-Scalar dashboard: the built-in API reference for exploring and testing endpoints.
+Scalar dashboard: built-in API reference for exploring and testing endpoints.
 
 ![Add record from Lab A](https://github.com/user-attachments/assets/5c075a0c-683a-4da3-ab8d-fb4eb1a8c37a)
 
-Lab A entry: the JSON ingestion flow used to add a new medical result.
+Lab A entry: JSON ingestion flow used to add a new medical result.
 
 ![Add record from Lab B](https://github.com/user-attachments/assets/60532f6a-6cfb-461b-9e45-ea0edeb0939b)
 
-Lab B entry: the text-based ingestion flow for alternate lab payloads.
+Lab B entry: text-based ingestion flow for alternate lab payloads.
 
 ## Why It Stands Out
 
