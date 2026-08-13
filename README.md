@@ -1,6 +1,6 @@
 # MediMerge
 
-MediMerge is a full-stack .NET and Flutter application built exclusively for the Kamsoft recruitment workshop. It ingests medical lab results in different formats, normalizes them through a pluggable processing pipeline, and presents the outcome in a recruiter-friendly dashboard designed for fast clinical review.
+MediMerge is a full-stack .NET and Flutter application built exclusively for the Kamsoft recruitment workshop. It ingests medical lab results in different formats, normalizes them through a pluggable processing pipeline, and presents the outcome on a dashboard designed for fast clinical review.
 
 ## Preview
 ![Main dashboard](https://github.com/user-attachments/assets/b7ad7faa-8653-41f3-ac89-0a7d050d9632)
